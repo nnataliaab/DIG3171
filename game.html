@@ -3,12 +3,16 @@ layout: default
 title: Digital Narrative Project
 ---
 
-# Digital Narrative Project
+<h1>The Creative Process</h1>
 
-## The Creative Process
+<p>An interactive digital narrative exploring artificial intelligence, human creativity, and the relationship between technology and creative expression.</p>
 
-An interactive digital narrative exploring artificial intelligence, human creativity, and the relationship between technology and creative expression.
+<h2>Play My Digital Narrative</h2>
 
-## Play My Digital Narrative
-
-<iframe src="the_creative_process.html" width="100%" height="550" frameborder="0" allowfullscreen></iframe>
+<iframe
+  src="the_creative_process.html"
+  width="100%"
+  height="600"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
